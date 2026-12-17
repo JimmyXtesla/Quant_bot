@@ -1,22 +1,80 @@
-<html>
-    <head>
-<title>Quant bot</title>
-<link rel="stylesheet" href="style.css">
-    </head>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quant bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
-    <div class="hero">
-        <div class="hero-title">
-            <p>Quant bot for your home!</p>
-        </div>
-        <div class="hero-subtitle">
-            <p>Quant bot is a powerful tool that helps you automate your trading strategies and make smarter investment decisions.</p>
-        </div>
+  <header class="navbar">
+    <a href="#" class="brand">Quant bot</a>
 
-        <div class="search-bar">
-            <input type="text" placeholder="Search...">
-        </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#platform">Platform</a>
+      <a href="#strategies">Strategies</a>
+      <a href="#insights">Insights</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="#signin" class="btn-signin">Sign In</a>
     </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-content">
+      <div class="hero-title">
+        <p>Quant bot for your home!</p>
+      </div>
+
+      <div class="hero-subtitle">
+        <p>
+          Quant bot is a powerful tool that helps you automate your trading
+          strategies and make smarter investment decisions.
+        </p>
+      </div>
+
+      <form class="search-bar" action="#" method="get" role="search">
+        <input type="text" placeholder="Search..." aria-label="Search strategies" />
+        <button type="submit" class="search-icon" aria-label="Submit search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <section class="stats-strip" aria-label="Platform metrics">
+      <div class="stat-item">
+        <span class="stat-value">+18.3%</span>
+        <span class="stat-label">Average annualized ROI</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">3,427</span>
+        <span class="stat-label">Active strategies</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value">72,000+</span>
+        <span class="stat-label">Global users</span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+  </script>
 </body>
-    
 </html>
