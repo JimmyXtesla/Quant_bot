@@ -169,12 +169,12 @@ body {
   font-size: 0.95rem;
   color: #05070c;
   background-color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(0, 255, 255, 0.15);
   border-radius: 999px;
   outline: none;
   box-shadow:
     0 12px 32px rgba(0, 0, 0, 0.45),
-    0 4px 12px rgba(99, 102, 241, 0.12);
+    0 4px 12px rgba(0, 255, 255, 0.12);
   transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
@@ -183,7 +183,7 @@ body {
 }
 
 .search-bar input:focus {
-  border-color: rgba(99, 102, 241, 0.8);
+  border-color: rgba(0, 255, 255, 0.8);
   box-shadow:
     0 0 0 3px var(--accent-glow),
     0 12px 36px rgba(0, 0, 0, 0.55);
