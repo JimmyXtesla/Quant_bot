@@ -13,5 +13,7 @@ public class Main {
         button.addActionListener(e -> {
             System.out.println("Button clicked!");
         });
+        String name = "John Doe";
+        System.out.println("Name: " + name);
     }
 }
