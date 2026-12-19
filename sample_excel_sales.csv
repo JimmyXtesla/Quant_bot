@@ -1,0 +1,4 @@
+BuyerName,BuyerTIN,ItemDescription,Qty,UnitPriceMWK,TaxType
+Lilongwe Hardware Ltd,30048192,Cement 50kg Bags,40,22500,STANDARD_17_5
+Kamuzu Pharmacy,30119402,Paracetamol Box 100s,15,4500,EXEMPT
+Walk-in Customer,,Solar LED Lamp,2,18000,STANDARD_17_5
